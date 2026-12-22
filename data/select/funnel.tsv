@@ -1,0 +1,29 @@
+stage	n	note
+pool_bib_entries	313	reference/literature/library.bib
+pool_tagged	312	handoff/select/full.jsonl
+search_candidate_rows	4792	search/candidates.jsonl
+search_candidates_unique	4791	unique pmids
+search_screened_unique	4791	screened.jsonl
+deduplicated_union_rows	5104	all rows in SELECTION.tsv
+passed_screen_exclude_code_empty	3088	role BG/M/A kept
+fulltext_assessed	171	unique keys in ft files
+fulltext_read	117	status READ
+fulltext_no_fulltext	54	status NO_FULLTEXT
+core_before_handcheck	16	ft core=yes
+strict_core	15	after CORE_HANDCHECK demotion
+near_core_ADJ	11	c2,c3,c4 yes, not core
+selected	29	cap 40
+selected_S0	6	
+selected_S1	8	
+selected_S2	10	
+selected_S3	1	
+selected_S4	4	
+excluded_X1	677	exclude_code over all rows
+excluded_X1;X2	1	exclude_code over all rows
+excluded_X1;X4	3	exclude_code over all rows
+excluded_X2	658	exclude_code over all rows
+excluded_X3	517	exclude_code over all rows
+excluded_X3;X4	2	exclude_code over all rows
+excluded_X4	49	exclude_code over all rows
+excluded_X5	7	exclude_code over all rows
+excluded_X7	101	exclude_code over all rows

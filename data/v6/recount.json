@@ -1,0 +1,281 @@
+{
+ "funnel": {
+  "shortlisted": 155,
+  "read": 129,
+  "unread": 26,
+  "read_not_in_shortlist": []
+ },
+ "relevance": {
+  "relevant": 86,
+  "yes": 32,
+  "partly": 54,
+  "not_relevant": 43,
+  "raw_counts": {
+   "partly": 54,
+   "no": 43,
+   "yes": 32
+  },
+  "records_using_answer_key": [
+   "35158998"
+  ]
+ },
+ "relevant_by_data_type": {
+  "bulk": 50,
+  "single_cell": 34,
+  "both": 2
+ },
+ "relevant_by_direction": {
+  "no_comparison": 65,
+  "within_uncertainty": 7,
+  "not_reported": 4,
+  "linear_better": 4,
+  "nonlinear_better": 6
+ },
+ "relevant_by_tier": {
+  "C": 82,
+  "A": 2,
+  "B": 2
+ },
+ "tier_A_ids": [
+  "32710834",
+  "38438709"
+ ],
+ "tier_B_ids": [
+  "40038818",
+  "42021407"
+ ],
+ "matched": {
+  "X": 16,
+  "of_relevant": 86,
+  "by_data_type": {
+   "bulk": 10,
+   "both": 1,
+   "single_cell": 5
+  },
+  "bulk_including_both": 11,
+  "single_cell_including_both": 6,
+  "ids": {
+   "18159940": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "Spearman across genes",
+    "direction": "within_uncertainty",
+    "record": "handoff/inventory/out/18159940.json"
+   },
+   "24045772": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "correlation across genes (out-of-fold)",
+    "direction": "linear_better",
+    "record": "handoff/inventory/out/24045772.json"
+   },
+   "24510099": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "10-fold CV R2 across genes",
+    "direction": "linear_better",
+    "record": "handoff/inventory/out/24510099.json"
+   },
+   "24564391": {
+    "dt": "bulk",
+    "delta": [
+     [
+      "protein, whole transcript",
+      0.010000000000000009
+     ]
+    ],
+    "metric": "correlation across genes (median of 100 splits)",
+    "direction": "within_uncertainty",
+    "record": "handoff/inventory/out/24564391.json"
+   },
+   "32710834": {
+    "dt": "bulk",
+    "delta": [
+     [
+      "breast",
+      0.07279999999999998
+     ],
+     [
+      "ovarian",
+      0.024799999999999933
+     ]
+    ],
+    "metric": "per-protein Pearson across test patients (mean over proteins)",
+    "direction": "nonlinear_better (breast); within_uncertainty (ovarian)",
+    "record": "handoff/inventory/out/32710834.json"
+   },
+   "34550730": {
+    "dt": "single_cell",
+    "delta": [
+     [
+      "median AUC, lower bound",
+      0.17000000000000004
+     ],
+     [
+      "median AUC, upper bound",
+      0.18000000000000005
+     ]
+    ],
+    "metric": "per-marker AUC (median over markers)",
+    "direction": "nonlinear_better",
+    "record": "handoff/inventory/out/34550730.json"
+   },
+   "36356032": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "per-protein Pearson across samples (median)",
+    "direction": "within_uncertainty",
+    "record": "handoff/inventory/out/36356032.json"
+   },
+   "37798250": {
+    "dt": "single_cell",
+    "delta": [
+     [
+      "HSPC",
+      0.03299999999999992
+     ],
+     [
+      "Myeloid",
+      0.04699999999999993
+     ],
+     [
+      "PBMC",
+      0.061
+     ]
+    ],
+    "metric": "Pearson on test cells (aggregation not stated), in-distribution",
+    "direction": "nonlinear_better",
+    "record": "handoff/inventory/out/37798250.json"
+   },
+   "38438709": {
+    "dt": "single_cell",
+    "delta": [
+     [
+      "NeurIPS GEX2ADT, RMSE",
+      0.0252
+     ]
+    ],
+    "metric": "RMSE on official test set (sign flipped: positive = non-linear lower error)",
+    "direction": "nonlinear_better",
+    "record": "handoff/inventory/out/38438709.json"
+   },
+   "39026798": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "per-protein R2 (validation set)",
+    "direction": "nonlinear_better",
+    "record": "handoff/inventory/out/39026798.json"
+   },
+   "39240541": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "per-protein Spearman across cell lines",
+    "direction": "within_uncertainty",
+    "record": "handoff/inventory/out/39240541.json"
+   },
+   "40404617": {
+    "dt": "single_cell",
+    "delta": [
+     [
+      "mean MAE over proteins",
+      0.009999999999999995
+     ]
+    ],
+    "metric": "MAE (sign flipped)",
+    "direction": "within_uncertainty",
+    "record": "handoff/inventory/out/40404617.json"
+   },
+   "41195419": {
+    "dt": "bulk",
+    "delta": null,
+    "metric": "LOOCV MSE",
+    "direction": "linear_better",
+    "record": "handoff/inventory/out/41195419.json"
+   },
+   "41816284": {
+    "dt": "both",
+    "delta": [
+     [
+      "single-cell PBMC, DeepGxP vs LR",
+      0.356
+     ]
+    ],
+    "metric": "per-protein Pearson (bulk: across samples; sc: across cells, median)",
+    "direction": "nonlinear_better",
+    "record": "handoff/inventory/out/41816284.json"
+   },
+   "42021407": {
+    "dt": "single_cell",
+    "delta": null,
+    "metric": "per-protein Pearson across cells",
+    "direction": "within_uncertainty",
+    "record": "handoff/inventory/out/42021407.json"
+   },
+   "42747208": {
+    "dt": "bulk",
+    "delta": [
+     [
+      "with self transcript",
+      -0.06000000000000005
+     ],
+     [
+      "without self transcript",
+      -0.050000000000000044
+     ]
+    ],
+    "metric": "per-gene Pearson across samples (median)",
+    "direction": "linear_better",
+    "record": "handoff/inventory/out/42747208.json"
+   }
+  },
+  "with_numeric_delta": [
+   "24564391",
+   "32710834",
+   "34550730",
+   "37798250",
+   "38438709",
+   "40404617",
+   "41816284",
+   "42747208"
+  ]
+ },
+ "not_matched_candidates": {
+  "24532840": "linear arm = published Tuller coefficients, not refit on the same split",
+  "20739923": "linear regression only in Supplementary S4; held-out split for it not verifiable",
+  "27434306": "GLM vs MARS only in S1 File; no held-out split stated (GCV / in-sample R2)",
+  "19447782": "linear numbers copied from earlier work, not run on same split",
+  "21687592": "linear numbers copied from earlier work, not run on same split",
+  "31410451": "comparator is mRNA proxy only (no linear parametric arm)",
+  "31870366": "comparator is mRNA proxy only (no linear parametric arm)",
+  "30346651": "mRNA proxy vs RF with extra features (inputs differ)",
+  "39333715": "in-sample BIC model selection; held-out PTR confounded",
+  "40787642": "simulation only",
+  "31101858": "no model comparison",
+  "38483032": "Seurat only (neighbour-based), called linear by authors",
+  "34620862": "CCA + kNN only (neighbour-based)",
+  "35969737": "linear only in simulation",
+  "37359727": "unsupervised SVD, no train/test split",
+  "42583200": "'best linear predictor' undefined; its KRR (Guanlab) is RBF = non-linear",
+  "40909507": "linear only",
+  "39131290": "no linear arm"
+ },
+ "unexplained_relevant_with_direction": [],
+ "draft_v5_numbers": {
+  "shortlisted": 155,
+  "read": 129,
+  "unread": 26,
+  "relevant": 86,
+  "relevant_yes": 32,
+  "relevant_partly": 54,
+  "not_relevant": 43,
+  "bulk": 50,
+  "single_cell": 34,
+  "both": 2,
+  "tier_A": 2,
+  "tier_B": 2,
+  "tier_C": 82
+ },
+ "flags": [
+  "EVIDENCE_NOTES Addendum A / STATE.md say 85 relevant (32 yes, 53 partly); records give 86 (32 yes, 54 partly)"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-11-24T01:03:52.574022+00:00",
+  "anchors": {
+    "B1_Yang2020": {
+      "openalex_id": "https://openalex.org/W3044615094",
+      "title": "Community Assessment of the Predictability of Cancer Protein and Phosphoprotein Levels from Genomics and Transcriptomics",
+      "year": 2020,
+      "doi": "https://doi.org/10.1016/j.cels.2020.06.013",
+      "cited_by_count": 31
+    },
+    "B2_Lance2022": {
+      "openalex_id": "https://openalex.org/W4223485171",
+      "title": "Multimodal single cell data integration challenge: results and lessons learned",
+      "year": 2022,
+      "doi": "https://doi.org/10.1101/2022.04.11.487796",
+      "cited_by_count": 108
+    },
+    "B2_Luecken2021": {
+      "openalex_id": "https://openalex.org/W3203263776",
+      "title": "A sandbox for prediction and integration of DNA, RNA, and proteins in single cells",
+      "year": 2021,
+      "doi": null,
+      "cited_by_count": 122
+    },
+    "B2B3_Luecken2025": {
+      "openalex_id": "https://openalex.org/W4411900437",
+      "title": "Defining and benchmarking open problems in single-cell analysis",
+      "year": 2025,
+      "doi": "https://doi.org/10.1038/s41587-025-02694-w",
+      "cited_by_count": 106
+    }
+  },
+  "counts_by_tag": {
+    "epmc_cit_B1_Yang2020": 33,
+    "epmc_cit_B1_LiGuan2019": 24,
+    "epmc_cit_B1_LiGuan2020_phospho": 15,
+    "epmc_cit_B2_scLinear2024": 10,
+    "epmc_cit_B2B3_OpenProblems2025": 47,
+    "epmc_cit_B3_QianYang2023": 1,
+    "epmc_cit_B3_CrossmodalNet2023": 1,
+    "epmc_kw_B1_cptac_dream": 65,
+    "epmc_kw_B1_dream_teams": 0,
+    "epmc_kw_B2_neurips2021": 31,
+    "epmc_kw_B2_gex2adt": 47,
+    "epmc_kw_B2_anchor_titles": 8,
+    "epmc_kw_B3_kaggle2022": 4,
+    "epmc_kw_B3_kaggle_citeseq": 7,
+    "oa_cit_B1_Yang2020": 30,
+    "oa_cit_B2_Lance2022": 106,
+    "oa_cit_B2_Luecken2021": 119,
+    "oa_cit_B2B3_Luecken2025": 105,
+    "oa_kw_B1_cptac_dream": 73,
+    "oa_kw_B2_neurips2021": 3,
+    "oa_kw_B2_gex2adt": 6,
+    "oa_kw_B3_kaggle2022": 15,
+    "oa_kw_B3_kaggle_cd34": 6,
+    "arxiv_B2_gex2adt": 0,
+    "arxiv_B2_neurips2021_citeseq": 0,
+    "arxiv_B2_predict_modality_bmmc": 0,
+    "arxiv_B3_openproblems_citeseq": 0,
+    "arxiv_B3_multimodal_kaggle": 1,
+    "arxiv_B1_cptac_dream": 0
+  },
+  "total_raw_hits": 757
+}
