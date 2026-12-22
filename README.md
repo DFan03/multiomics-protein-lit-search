@@ -4,6 +4,7 @@ Reproducible scripts, search queries, protocols, and derived summary tables supp
 
 - **Repository:** <https://github.com/DFan03/multiomics-protein-lit-search>
 - **Companion PoC benchmark repository:** <https://github.com/DFan03/multiomics-protein-poc-benchmark>
+- **Complete Search Log Archive (Appendix A, A.1–A.6):** [docs/APPENDIX_A_SEARCH_LOG.md](docs/APPENDIX_A_SEARCH_LOG.md) (all 43 PubMed queries `Q01–Q43`, 26 seed PMIDs, 6 Step-3 queries, eligibility rule, and shared-benchmark search table)
 
 ## Overview
 
@@ -24,6 +25,8 @@ The pipeline consists of two complementary, auditable literature streams:
 
 ```text
 multiomics-protein-lit-search/
+├── docs/
+│   └── APPENDIX_A_SEARCH_LOG.md           # Full verbatim Appendix A (A.1–A.6, Q01–Q43, seeds, Step 3 & benchmark tables)
 ├── protocols/
 │   ├── bridge/BRIDGE_PROTOCOL.md          # Frozen auxiliary bridge-search protocol
 │   ├── inventory/SCHEMA.md                # Full-text extraction schema definition
