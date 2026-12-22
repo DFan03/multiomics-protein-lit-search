@@ -10,14 +10,15 @@ Reproducible scripts, search queries, protocols, and derived summary tables supp
 The pipeline consists of two complementary, auditable literature streams:
 
 1. **Stream 1 — Structured Systematic Search & Appraisal**
-   - 43 PubMed queries (`Q01–Q43`, 63 executions across date windows), Europe PMC forward/backward citation snowballing (26 seeds), and a targeted 6-query replan search.
-   - High-recall screening, full-text open-access retrieval, schema-based appraisal (`protocols/inventory/SCHEMA.md`), and deterministic recounting (`scripts/recount_v5.py`).
-   - **Result:** 155 shortlisted records → 129 full texts read → **86 relevant studies** (32 fully relevant, 54 partly relevant; 50 bulk, 34 single-cell, 2 both), including **16 matched linear vs. non-linear contrasts** (8 with numeric same-metric deltas; `data/v6/recount.json`, `data/v6/MASTER_TABLE.md`).
+   - 43 PubMed queries (`Q01–Q43`, 63 executions across date windows, including four 2019–2026 queries capped at 200 hits leaving `1,329` lower-ranked records unretrieved), Europe PMC forward/backward citation snowballing (26 seeds), and a targeted 6-query follow-up PubMed search returning **`4,927` unique candidate records** (`4,791` Step 1 + `136` Step 3).
+   - High-recall screening condensed candidates into a **`495`-record structured tagging pool** (`359` Step 1 + `136` Step 3) and **`155` shortlisted papers** (`142` Step 1 [`88` query, `54` snowball] + `13` Step 3; `113` bulk, `37` single-cell, `5` both) predicting protein abundance in bulk, single-cell, or dual-modality data.
+   - Full-text retrieval and schema-based extraction (`protocols/inventory/SCHEMA.md`, recounted deterministically by `scripts/recount_v5.py`) assessed **`129` obtained full texts** (`26` of `155` unobtained owing to lack of institutional access), yielding **`86` relevant studies** (`32` fully relevant, `54` partly relevant: `50` bulk, `34` single-cell, `2` both) and **`43` exclusions**, including **16 matched linear vs. non-linear contrasts** (8 with numeric same-metric deltas; `data/v6/recount.json`, `data/v6/MASTER_TABLE.md`).
+   - **Stratified quality audits:** Abstract screening observed **`0/160` strict missed primary studies** across rejected abstracts (one-sided 95% Clopper-Pearson upper bounds `4.9%–11.3%` per stratum, `~1.9%` pooled) and **`3/160` lenient borderline misses**; full-text audit observed **`0/30` missed matched contrasts** (95% upper bound `9.5%`) alongside **`3/30` unsure** owing to inaccessible supplements or abstract-only text.
    - An auxiliary bridge search protocol (`protocols/bridge/BRIDGE_PROTOCOL.md`, frozen 2026-11-09) informed methodological context without contributing records to the Stream 1 evidence base.
 
 2. **Stream 2 — Shared-Benchmark Literature Search**
    - Citation chasing (Europe PMC & OpenAlex) and keyword/arXiv retrieval across three public shared benchmarks: **B1** (NCI-CPTAC DREAM Proteogenomics Challenge), **B2** (NeurIPS 2021 GEX2ADT), and **B3** (Kaggle 2022 / Open Problems CITE-seq).
-   - **Result:** 551 unique deduplicated candidates (`data/benchmarks/CANDIDATES.tsv`) → 121 non-excluded → 117/121 (96.7%) full texts extracted and quote-verified → **9 Tier A**, **32 Tier B**, **23 Tier C**, and 53 excluded papers (`data/benchmarks/TIER_A_TABLE.md`).
+   - **Result:** **`551` unique deduplicated candidates** (`data/benchmarks/CANDIDATES.tsv`) → `121` non-excluded → **`117/121` (96.7%) full texts** extracted and quote-verified → **`9` Tier A**, **`32` Tier B**, **`23` Tier C**, and **`53` exclusions** (`data/benchmarks/TIER_A_TABLE.md`).
 
 ## Repository Layout
 
